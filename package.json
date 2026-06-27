@@ -1,0 +1,17 @@
+{
+  "name": "ml11-forcewipe-countdown",
+  "version": "1.0.0",
+  "description": "Bot that countsdown till next forcewipe",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "michaell11",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "luxon": "^3.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
